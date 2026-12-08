@@ -17853,7 +17853,7 @@ __metadata:
     node-notifier: 10.0.1
     ol: 7.4.0
     ol-ext: 4.0.10
-    papaparse: 5.4.1
+    papaparse: 5.7.1
     pluralize: ^8.0.0
     postcss: 8.4.31
     postcss-loader: 7.3.3
@@ -23153,6 +23153,13 @@ __metadata:
   version: 5.4.1
   resolution: "papaparse@npm:5.4.1"
   checksum: fc9e52f7158dca3517c229e3309065b1ab5da6c7194572fba4f31ff138bc43e3c91182cc40365cc828f97fe10d0aca416068fd731661058bea0f69ddb84a411a
+  languageName: node
+  linkType: hard
+
+"papaparse@npm:5.7.1":
+  version: 5.7.1
+  resolution: "papaparse@npm:5.7.1"
+  checksum: 84566e43509a6c7139a796b2526f3e6959207a4eefe17b2442734b5fbdb0d559669f517aea494a7adaf87486c80658053794e356a28eb7dcc164512b9f4beb7c
   languageName: node
   linkType: hard
 
