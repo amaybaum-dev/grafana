@@ -17851,7 +17851,7 @@ __metadata:
     ngtemplate-loader: 2.1.0
     node-forge: ^1.3.1
     node-notifier: 10.0.1
-    ol: 7.4.0
+    ol: 7.5.0
     ol-ext: 4.0.10
     papaparse: 5.4.1
     pluralize: ^8.0.0
@@ -22797,7 +22797,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ol@npm:7.4.0, ol@npm:^7.3.0":
+"ol@npm:7.4.0":
   version: 7.4.0
   resolution: "ol@npm:7.4.0"
   dependencies:
@@ -22807,6 +22807,19 @@ __metadata:
     pbf: 3.2.1
     rbush: ^3.0.1
   checksum: 0cc8cfbbb0fb2f2d6037e53e56cfbe24eabce647eefc73e03b3ee285973ee39f6ec45276fb2b3ef877878b3f28b75914cac054e036ea3b82e1314d5eeb28e723
+  languageName: node
+  linkType: hard
+
+"ol@npm:7.5.0, ol@npm:^7.3.0":
+  version: 7.5.0
+  resolution: "ol@npm:7.5.0"
+  dependencies:
+    earcut: ^2.2.3
+    geotiff: ^2.0.7
+    ol-mapbox-style: ^10.1.0
+    pbf: 3.2.1
+    rbush: ^3.0.1
+  checksum: b3c8d849b155bb99e85d286153520861e985023e378f720ce5bcd937c7458f58452ca75c176e02ee0016e5e517a854d8b86f78de3a7c849edab0e2639d002da8
   languageName: node
   linkType: hard
 
